@@ -1,2 +1,6 @@
-print("Day 1 starts soon!")
-print("I am building myself into a better engineer.")
+name = input("What's your name? ")
+goal = input("What do you want to become? ")
+
+print()
+print("Hello", name)
+print("Your goal:", goal)
